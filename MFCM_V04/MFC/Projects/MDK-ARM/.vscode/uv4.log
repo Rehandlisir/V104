@@ -1,0 +1,13 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'MFC'
+compiling wavplay.c...
+..\..\Drivers\./BSP/Common_IIC2/myiic.h(58): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/ES8388/es8388.h(25): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\BSP\WAVPLAY\wavplay.c: 2 warnings, 0 errors
+linking...
+Program Size: Code=221984 RO-data=47604 RW-data=752 ZI-data=32601872  
+FromELF: creating hex file...
+"..\..\Output\atk_h743.axf" - 0 Error(s), 2 Warning(s).
+Build Time Elapsed:  00:01:44

@@ -1,0 +1,106 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: admin Lenovo, admin, LIC=ATTQ1-CMZ8E-Y8DFK-ZJVU5-9CMLV-56J1B
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.1.0.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\Lenovo\Desktop\Modular-Project\Modular-Project\V104\AMOLED_V04\Projects\MDK-ARM\Rehand_h743.uvprojx
+Project File Date:  07/27/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'AMOLED'
+compiling can.c...
+..\..\Drivers\./BSP/CAN/can.h(254): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./SYSTEM/usart/usart.h(43): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\BSP\CAN\can.c(353): warning:  #1-D: last line of file ends without a newline
+  }
+..\..\Drivers\BSP\CAN\can.c: 3 warnings, 0 errors
+compiling myui.c...
+..\..\Drivers\./BSP/UI/ui_data.h(6): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/CAN/can.h(254): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/LCD/lcd.h(80): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\BSP\UI\myui.c(307): warning:  #223-D: function "touchpad_is_pressed" declared implicitly
+      if (touchpad_is_pressed())
+..\..\Drivers\BSP\UI\myui.c(309): warning:  #223-D: function "touchpad_get_xy" declared implicitly
+          touchpad_get_xy(&x, &y);
+..\..\Drivers\BSP\UI\myui.c(313): warning:  #186-D: pointless comparison of unsigned integer with zero
+          if(volume_value < 0)   volume_value = 0;
+..\..\Drivers\BSP\UI\myui.c: 6 warnings, 0 errors
+compiling API_Schedule.c...
+..\..\Drivers\./SYSTEM/usart/usart.h(43): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/LCD/lcd.h(80): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/TOUCH/gt623_touch.h(51): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/UI/ui_data.h(6): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/CAN/can.h(254): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\BSP\API\API_Schedule.c: 5 warnings, 0 errors
+compiling task.c...
+..\..\Drivers\./SYSTEM/usart/usart.h(43): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/LCD/lcd.h(80): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/TOUCH/gt623_touch.h(51): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/UI/ui_data.h(6): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/CAN/can.h(254): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\BSP\TASK\task.c: 5 warnings, 0 errors
+compiling main.c...
+..\..\Drivers\./SYSTEM/usart/usart.h(43): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/LCD/lcd.h(80): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/TOUCH/gt623_touch.h(51): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/UI/ui_data.h(6): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\Drivers\./BSP/CAN/can.h(254): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\..\User\main.c: 5 warnings, 0 errors
+linking...
+Program Size: Code=221884 RO-data=47336 RW-data=688 ZI-data=32601280  
+FromELF: creating hex file...
+"..\..\Output\atk_h743.axf" - 0 Error(s), 24 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32H7xx_DFP.4.1.3.pack
+                Keil.STM32H7xx_DFP.4.1.3
+                STMicroelectronics STM32H7 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:58
+</pre>
+</body>
+</html>
